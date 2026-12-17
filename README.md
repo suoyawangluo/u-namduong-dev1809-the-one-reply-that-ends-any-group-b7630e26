@@ -8,7 +8,7 @@
 [![last commit](https://img.shields.io/github/last-commit/suoyawangluo/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
 [![repo size](https://img.shields.io/github/repo-size/suoyawangluo/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
 
-Entry for the make.fun bounty [The One Reply That Ends Any Group-Chat Argument](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26): a 19-word mock-official ruling that makes replying too expensive
+Entry for the make.fun bounty [The One Reply That Ends Any Group-Chat Argument](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26): a 17-word mock-official ruling that makes replying too expensive
 
 Run `python3 main.py`; it writes the entry to `/output/` (or `$MAKEFUN_OUTPUT_DIR/`).
 
